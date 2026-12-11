@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voter's Certification Form</title>
+</head>
+<body>
+
+    <a href="index.html" style="display:inline-block;margin-bottom:16px;padding:8px 14px;font-family:Arial,sans-serif;font-size:14px;font-weight:700;text-decoration:none;background-color:#FFFFFF;color:#111111;border:2px solid #333333;border-radius:4px;">← Back to Homepage</a>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+        <div style="text-align: center;">
+            <p>Republic of the Philippines<br>
+            COMMISSION ON ELECTIONS<br>
+            Office of the Election Officer<br>
+            <b>CALBAYOG CITY, SAMAR (WESTERN SAMAR)</b></p>
+            
+            <h2>VOTER'S CERTIFICATION</h2>
+        </div>
+
+        <div>
+            <label for="voter_id">Voter's Identification Number:</label>
+            <input type="text" id="voter_id" name="voter_id" required>
+        </div>
+        
+        <br>
+
+        <table border="0" width="100%">
+            <tr>
+                <td width="50%">
+                    <label for="province">Province:</label>
+                    <input type="text" id="province" name="province" required>
+                </td>
+                <td width="50%">
+                    <label for="vrr_no">VRR No.:</label>
+                    <input type="text" id="vrr_no" name="vrr_no" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="municipality">Municipality:</label>
+                    <input type="text" id="municipality" name="municipality" required>
+                </td>
+                <td>
+                    <label for="illiterate">Illiterate /</label>
+                    <input type="checkbox" id="illiterate" name="disability_status" value="illiterate">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="barangay">Barangay:</label>
+                    <input type="text" id="barangay" name="barangay" required>
+                </td>
+                <td>
+                    <label for="disabled">Disabled:</label>
+                    <input type="checkbox" id="disabled" name="disability_status" value="disabled">
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="precinct_no">Precinct No.:</label>
+                    <input type="text" id="precinct_no" name="precinct_no" required>
+                </td>
+                <td></td>
+            </tr>
+        </table>
+
+        <br>
+
+        <fieldset>
+            <legend>Voter Information</legend>
+            <table border="0" width="100%">
+                <tr>
+                    <td width="60%">
+                        <p>
+                            <label for="fullname">Name:</label>
+                            <input type="text" id="fullname" name="fullname" style="width: 70%;" required>
+                        </p>
+                        <p>
+                            <label for="sex">Sex:</label>
+                            <select id="sex" name="sex" required>
+                                <option value="">--Select Sex--</option>
+                                <option value="Male">Male</option>
+                                <option value="Female">Female</option>
+                            </select>
+                        </p>
+                        <p>
+                            <label for="civil_status">Civil Status:</label>
+                            <select id="civil_status" name="civil_status" required>
+                                <option value="">--Select Status--</option>
+                                <option value="Single">Single</option>
+                                <option value="Married">Married</option>
+                                <option value="Widowed">Widowed</option>
+                                <option value="Divorced">Divorced</option>
+                            </select>
+                        </p>
+                        <p>
+                            <label for="residence">Residence:</label>
+                            <textarea id="residence" name="residence" rows="3" style="width: 70%;" required></textarea>
+                        </p>
+                    </td>
+                    <td width="40%" valign="top">
+                        <p><label for="photograph">BIOMETRICS (Photograph):</label></p>
+                        <input type="file" id="photograph" name="photograph" accept="image/*" required>
+                        <br><br>
+                        <div style="border: 1px solid black; width: 120px; height: 100px; text-align: center; line-height: 100px;">
+                            Fingerprint
+                        </div>
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+
+        <br>
+
+        <table border="0" width="100%">
+            <tr>
+                <td width="50%" valign="top">
+                    <strong>PERIOD OF RESIDENCE IN:</strong><br><br>
+                    <label for="residence_duration">Municipality:</label>
+                    <input type="text" id="residence_duration" name="residence_duration" required><br><br>
+                    
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob" required><br><br>
+                    
+                    <label for="reg_date">Date of Registration:</label>
+                    <input type="date" id="reg_date" name="reg_date" required><br><br>
+                    
+                    <label for="sector">Sector:</label>
+                    <input type="text" id="sector" name="sector" required><br><br>
+                    
+                    <label for="reg_type">Registration Type:</label>
+                    <input type="text" id="reg_type" name="reg_type" required>
+                </td>
+                <td width="50%" valign="top">
+                    <strong>VOTING RECORD</strong><br><br>
+                    <label for="voting_current">Current:</label>
+                    <input type="text" id="voting_current" name="voting_current" required><br><br>
+                    
+                    <label for="voting_previous">Previous:</label>
+                    <input type="text" id="voting_previous" name="voting_previous" required>
+                </td>
+            </tr>
+        </table>
+
+        <br>
+
+        <p>
+            Issued and signed on this <input type="text" name="issue_day" size="5" required> day of 
+            <input type="text" name="issue_month" size="10" required>, 20<input type="number" name="issue_year_suffix" min="0" max="99" size="3" required> 
+            at CALBAYOG CITY, SAMAR (WESTERN SAMAR).
+        </p>
+
+        <br>
+
+        <table border="0" width="100%">
+            <tr>
+                <td width="50%">
+                    <p>
+                        <label for="or_num">Paid Under O.R. #:</label>
+                        <input type="text" id="or_num" name="or_num" required>
+                    </p>
+                    <p>
+                        <label for="amount_paid">Amount Paid:</label>
+                        <input type="text" id="amount_paid" name="amount_paid" required>
+                    </p>
+                    <p>
+                        <label for="date_issued">Date Issued:</label>
+                        <input type="date" id="date_issued" name="date_issued" required>
+                    </p>
+                </td>
+                <td width="50%" align="center" valign="bottom">
+                    <p>CERTIFIED CORRECT:</p>
+                    <br><br>
+                    <input type="text" name="election_officer_name" style="text-align: center;" required><br>
+                    <label><em>Election Officer</em></label>
+                </td>
+            </tr>
+        </table>
+
+        <br><hr><br>
+        
+        <div>
+            <input type="submit" value="Submit Voter Certification Data">
+        </div>
+    </form>
+
+</body>
+</html>

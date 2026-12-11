@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Colors Exercise</title>
+    <style type="text/css">
+        
+        body {
+            background-color: #110922; 
+            background-image: 
+                radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.15) 1px, transparent 1px),
+                radial-gradient(circle at 80% 70%, rgba(255, 255, 255, 0.15) 1px, transparent 1px),
+                linear-gradient(180deg, #110922 0%, #170d2e 100%);
+            background-size: 80px 80px, 120px 120px, 100% 100%;
+            color: #ffffff; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 40px 20px;
+            max-width: 850px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            color: #ff007f; 
+            text-shadow: 0 0 12px rgba(255, 0, 127, 0.6);
+            font-size: 3.2rem;
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: rgb(218, 112, 214); 
+            text-shadow: 0 0 8px rgba(218, 112, 214, 0.5);
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 40px;
+        }
+
+        h3 {
+            color: hsl(270, 100%, 80%); 
+            border-bottom: 2px solid rgba(218, 119, 242, 0.4);
+            padding-bottom: 8px;
+            margin-top: 40px;
+            font-size: 1.6rem;
+        }
+
+        p {
+            color: #f1e6ff; 
+            line-height: 1.7;
+            font-size: 1.15rem;
+        }
+
+        a {
+            color: #00ffff; 
+            text-decoration: underline;
+            font-weight: bold;
+        }
+
+        ul {
+            background-color: #1c103a; 
+            border: 1px solid rgba(218, 119, 242, 0.4);
+            border-radius: 12px;
+            padding: 25px 30px;
+            list-style-position: inside;
+        }
+
+        li {
+            padding: 10px 14px;
+            font-weight: 700; 
+            margin-bottom: 6px;
+            border-radius: 6px;
+            background-color: rgba(255, 255, 255, 0.07); 
+        }
+
+        .color-list li:nth-child(1) { color: #ff2a55; } 
+        .color-list li:nth-child(2) { color: #e61a4c; } 
+        .color-list li:nth-child(3) { color: #ff91a4; } 
+        .color-list li:nth-child(4) { color: #ff5268; } 
+        .color-list li:nth-child(5) { color: #ff7f50; } 
+        .color-list li:nth-child(6) { color: #ffb7c5; } 
+        .color-list li:nth-child(7) { color: #ff4d4d; } 
+        .color-list li:nth-child(8) { color: #ff9f43; } 
+        .color-list li:nth-child(9) { color: #10b981; } 
+        .color-list li:nth-child(10) { color: #50c878; } 
+        .color-list li:nth-child(11) { color: #4ade80; } 
+        .color-list li:nth-child(12) { color: #00e5ff; } 
+        .color-list li:nth-child(13) { color: #98ff98; } 
+        .color-list li:nth-child(14) { color: #00b0ff; } 
+        .color-list li:nth-child(15) { color: #e6e6fa; } 
+        .color-list li:nth-child(16) { color: #bf80ff; } 
+        .color-list li:nth-child(17) { color: #d633ff; } 
+        .color-list li:nth-child(18) { color: #c8a2c8; } 
+        .color-list li:nth-child(19) { color: #b39ddb; } 
+
+        .shows-list li { color: #ffb3ff; background-color: rgba(255, 255, 255, 0.05); }
+
+        .music-list li { color: #b3ffff; background-color: rgba(255, 255, 255, 0.05); }
+
+        .announcement-board {
+            background-color: #1c103a;
+            border: 2px solid rgba(186, 85, 211, 0.6);
+            border-radius: 16px;
+            padding: 25px;
+            margin-top: 40px;
+            box-shadow: 0 0 20px rgba(186, 85, 211, 0.1);
+        }
+
+        .event-card {
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: rgba(255, 255, 255, 0.04);
+        }
+
+        .halloween-card {
+            border: 1px dashed #ff9f43;
+        }
+        .halloween-text {
+            font-family: 'Impact', 'Arial Black', sans-serif;
+            color: #ff9f43;
+            font-size: 1.8rem;
+            letter-spacing: 2px;
+        }
+
+        .christmas-card {
+            border: 1px dashed #ff4d4d;
+        }
+        .christmas-text {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            color: #ff4d4d;
+            font-size: 1.7rem;
+            font-weight: bold;
+        }
+
+        .saints-card {
+            border: 1px dashed #ffd700;
+        }
+        .saints-text {
+            font-family: 'Georgia', serif;
+            color: #ffd700;
+            font-size: 1.5rem;
+            text-shadow: 0 0 4px rgba(255, 215, 0, 0.4);
+            font-variant: small-caps;
+        }
+
+        .souls-card {
+            border: 1px dashed #e0e0e0;
+        }
+        .souls-text {
+            font-family: 'Times New Roman', Times, serif;
+            color: #ffffff;
+            font-size: 1.8rem;
+            font-style: italic;
+            font-weight: bold;
+        }
+
+        .emoji-span {
+            font-size: 1.8rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<a href="index.html" style="display:inline-block;margin-bottom:16px;padding:8px 14px;font-family:Arial,sans-serif;font-size:14px;font-weight:700;text-decoration:none;background-color:#8B5CF6;color:#FFFFFF;border:2.5px solid #111111;box-shadow:3px 3px 0 #111111;">← Back to Homepage</a>
+
+    <h1>Welcome to My Website</h1>
+    <h2>Learning CSS Colors</h2>
+
+    <p>This is my first CSS color exercise.</p>
+
+    <h3>About Me 👤</h3>
+    <p>I am Jhon Carlo Ramonida, a second-year student at Northwest Samar State University. 
+        Outside of my academic pursuits, I am passionate about diving into the atmospheric worlds of 
+        thriller and horror movies and shows, as well as listening to different music genres. 
+        I also dedicate time to sharpening my stenography skills through dictation practices.</p>
+
+    <h3>My Favorite Colors 🎨</h3>
+    <ul class="color-list">
+        <li>Crimson</li>
+        <li>Burgundy</li>
+        <li>Sweet Salmon</li>
+        <li>Dark Wine</li>
+        <li>Coral</li>
+        <li>Pastel Pink</li>
+        <li>Maroon</li>
+        <li>Autumn Leaf</li>
+        <li>Evergreen</li>
+        <li>Emerald</li>
+        <li>Forest Green</li>
+        <li>Dark Teal</li>
+        <li>Mint Leaf</li>
+        <li>Cerulean</li>
+        <li>Lavender</li>
+        <li>Amethyst Purple</li>
+        <li>Royal Plum</li>
+        <li>Lilac</li>
+        <li>Wisteria</li>
+    </ul>
+
+    <h3>My Favorite Shows & Movies 🍿</h3>
+    <ul class="shows-list">
+        <li>Euphoria</li>
+        <li>Sixth Sense</li>
+        <li>The Others</li>
+        <li>The Uninvited</li>
+        <li>Marrowbone</li>
+        <li>Yellowjackets</li>
+        <li>Mean Girls</li>
+        <li>Legally Blonde</li>
+        <li>Why Women Kill</li>
+        <li>Dark</li>
+        <li>Doctor Who</li>
+        <li>It's What's Inside</li>
+    </ul>
+
+    <h3>My Favorite Music 🎧</h3>
+    <ul class="music-list">
+        <li>Chappell Roan - HOT TO GO</li>
+        <li>Chappell Roan - Good Luck, Babe</li>
+        <li>Chappell Roan - Pink Pony Club</li>
+        <li>Chappell Roan - The Subway</li>
+        <li>NIKI - lowkey</li>
+        <li>NIKI - You'll be in my heart</li>
+        <li>Olivia Rodrigo - drop dead</li>
+        <li>Olivia Rodrigo - stupid song</li>
+        <li>Olivia Rodrigo - maggots for brains</li>
+        <li>Olivia Rodrigo - love is embarrassing</li>
+        <li>Sabrina Carpenter - My Man on Willpower</li>
+        <li>Sabrina Carpenter - Go Go Juice</li>
+        <li>Sabrina Carpenter - Such a Funny Way</li>
+        <li>Sabrina Carpenter - Manchild</li>
+        <li>Sabrina Carpenter - Nobody's son</li>
+        <li>Twice - I GOT YOU</li>
+        <li>Twice - What is love?</li>
+        <li>Twice - Fancy</li>
+        <li>Ciara - Thinkin' bout you</li>
+        <li>Adela - Ain't in LA</li>
+        <li>Ashe - Stop The Wedding!</li>
+    </ul>
+
+    <p>🌐 Visit my <a href="https://letterboxd.com" target="_blank">Favorite Website</a></p>
+
+    <div class="announcement-board">
+        <h3 style="margin-top:0; border-color: rgba(186,85,211,0.6); text-align: center;">🎉 Special Upcoming Events 🎉</h3>
+        
+        <div class="event-card halloween-card">
+            <span class="emoji-span">🎃</span>
+            <span class="halloween-text">Halloween Party</span>
+            <span class="emoji-span">👻</span>
+        </div>
+
+        <div class="event-card christmas-card">
+            <span class="emoji-span">🎄</span>
+            <span class="christmas-text">Christmas Celebration</span>
+            <span class="emoji-span">🎁</span>
+        </div>
+
+        <div class="event-card saints-card">
+            <span class="emoji-span">✨</span>
+            <span class="saints-text">All Saints' Day</span>
+            <span class="emoji-span">👼</span>
+        </div>
+
+        <div class="event-card souls-card">
+            <span class="emoji-span">🕯️</span>
+            <span class="souls-text">All Souls' Day</span>
+            <span class="emoji-span">🕊️</span>
+        </div>
+    </div>
+
+</body>
+</html>
